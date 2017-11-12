@@ -1,1 +1,1 @@
-Hoşgeldiniz!
+Hoşgeldiniz! lgbti.github.io wiki!
